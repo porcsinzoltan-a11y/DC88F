@@ -6,7 +6,7 @@
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
     <script src="kuyusok.json"></script>
-    <script src="script.js"></script>
+
     <script src="server.js"></script>
 </head>
 <body>
@@ -15,13 +15,14 @@
     <input type="text" id="nev" placeholder="Név">
     <input type="text" id="fajta" placeholder="Fajta">
     <input type="number" id="eletkor" placeholder="Életkor">
-    <button style="background-color: lightgreen;" id="hozad">Hozzáadás</button>
+    <button style="background-color: lightgreen;" id="hozzaadas">Hozzáadás</button>
     
     <br>
-    <button style="background-color: lightblue;" id="fris">Lista frissítése / Betöltése</button>
+    <button style="background-color: lightblue;" id="LekeresGomb" class="nagy-gomb">Lista frissítése / Betöltése</button>
 
 
+    <div id="kutyusContainer" class="container"></div>
 
-
+    <script src="script.js"></script>
 </body>
 </html>
