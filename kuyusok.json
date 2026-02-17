@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "nev": "Buksi",
+    "fajta": "Golden Retriever",
+    "kor": 3
+  },
+  {
+    "id": 2,
+    "nev": "Morzsa",
+    "fajta": "Beagle",
+    "kor": 5
+  }
+]
